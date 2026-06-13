@@ -1,0 +1,25 @@
+{
+  "mcpServers": {
+    "ebsa": {
+      "type": "stdio",
+      "command": "python",
+      "args": ["backend/mcp/ebsa_server.py"],
+      "cwd": "/home/neuro/computer/development/health-ai",
+      "description": "Evidence-Based Symptom Analyzer — physical symptoms, differential diagnosis"
+    },
+    "pspa": {
+      "type": "stdio",
+      "command": "python",
+      "args": ["backend/mcp/pspa_server.py"],
+      "cwd": "/home/neuro/computer/development/health-ai",
+      "description": "Psychiatric Symptom Pattern Analyzer — mental health, risk assessment"
+    },
+    "spic": {
+      "type": "stdio",
+      "command": "python",
+      "args": ["backend/mcp/spic_server.py"],
+      "cwd": "/home/neuro/computer/development/health-ai",
+      "description": "Smart Prescription Interaction Checker — drug interaction analysis"
+    }
+  }
+}
