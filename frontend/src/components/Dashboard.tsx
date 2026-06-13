@@ -485,7 +485,7 @@ function Dashboard() {
   ]
 
   const toolLabel: Record<Tool, string> = {
-    auto: 'Auto — Evidence-Based Symptom Analysis',
+    auto: 'Automatic Detection',
     ebsa: 'Evidence-Based Symptom Analysis',
     pspa: 'Psychiatric Symptom Pattern Analysis',
     spic: 'Smart Prescription Interaction Check',
